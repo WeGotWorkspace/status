@@ -69,19 +69,20 @@
     "url": "turn.wegotworkspace.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "calls-turn",
-    "status": "down",
-    "uptime": "99.93%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.93%",
+    "status": "up",
+    "uptime": "99.72%",
+    "uptimeDay": "90.12%",
+    "uptimeWeek": "98.59%",
+    "uptimeMonth": "99.58%",
+    "uptimeYear": "99.72%",
     "time": 121,
-    "timeDay": 90,
-    "timeWeek": 110,
-    "timeMonth": 120,
+    "timeDay": 117,
+    "timeWeek": 115,
+    "timeMonth": 121,
     "timeYear": 121,
     "dailyMinutesDown": {
-      "2026-12-11": 43
+      "2026-12-11": 43,
+      "2026-12-28": 142
     }
   },
   {
